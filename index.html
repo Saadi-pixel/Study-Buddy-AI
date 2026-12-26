@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyBuddy AI</title>
+    <meta name="description" content="Your friendly, patient AI study companion that simplifies complex topics through chat, flashcards, and real-time voice tutoring.">
+    <meta property="og:title" content="StudyBuddy AI">
+    <meta property="og:description" content="Your friendly, patient AI study companion that simplifies complex topics through chat, flashcards, and real-time voice tutoring.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', 'Noto Sans Arabic', sans-serif; transition: background-color 0.3s, color 0.3s; }
+
+        /* Urdu Nastaliq RTL typography */
+        .urdu-text {
+            font-family: 'Noto Nastaliq Urdu', 'Noto Sans Arabic', 'Inter', sans-serif !important;
+            direction: rtl;
+            unicode-bidi: plaintext;
+            line-height: 2.15 !important;
+        }
+        .urdu-text-center {
+            font-family: 'Noto Nastaliq Urdu', 'Noto Sans Arabic', 'Inter', sans-serif !important;
+            direction: rtl;
+            text-align: center;
+            unicode-bidi: plaintext;
+            line-height: 2.15 !important;
+        }
+        .urdu-text b,
+        .urdu-text strong {
+            font-weight: 700;
+        }
+        .urdu-input {
+            font-family: 'Noto Nastaliq Urdu', 'Noto Sans Arabic', 'Inter', sans-serif !important;
+            line-height: 2 !important;
+        }
+
+        /* Dynamic Dark Mode core styles */
+        html.dark body {
+            background-color: #020617; /* slate-950 background */
+            color: #f8fafc; /* slate-50 text */
+        }
+
+        /* Support transitions for a more high-end feel */
+        html.dark, html.dark body, html.dark aside, html.dark header, html.dark div, html.dark button, html.dark input, html.dark textarea {
+            transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Standard view card/inner element fallback styles inside dark mode */
+        html.dark .bg-white {
+            background-color: #0f172a !important; /* slate-900 */
+            color: #f1f5f9;
+        }
+        html.dark .bg-\[\#F8FAFC\] {
+            background-color: #020617 !important; /* slate-950 background */
+        }
+        
+        /* Borders integration */
+        html.dark .border-slate-200, 
+        html.dark .border-slate-100, 
+        html.dark .border-slate-50,
+        html.dark .border-indigo-50 {
+            border-color: #1e293b !important; /* slate-800 */
+        }
+
+        /* Base colors adaptation */
+        html.dark .text-slate-900 {
+            color: #f8fafc !important;
+        }
+        html.dark .text-slate-800 {
+            color: #f1f5f9 !important;
+        }
+        html.dark .text-slate-700 {
+            color: #cbd5e1 !important;
+        }
+        html.dark .text-slate-600 {
+            color: #94a3b8 !important;
+        }
+        html.dark .text-slate-500 {
+            color: #64748b !important;
+        }
+        html.dark .text-slate-400 {
+            color: #475569 !important;
+        }
+
+        /* Background elements and forms transition */
+        html.dark .bg-slate-50 {
+            background-color: #1e293b !important; /* slate-800 */
+            color: #f1f5f9;
+        }
+        html.dark .bg-slate-100 {
+            background-color: #334155 !important; /* slate-700 */
+        }
+        html.dark .bg-slate-200 {
+            background-color: #475569 !important; /* slate-600 */
+        }
+
+        /* Inputs and Interactive Elements */
+        html.dark input, 
+        html.dark textarea,
+        html.dark select {
+            background-color: #1e293b !important; /* slate-800 */
+            color: #f1f5f9 !important;
+            border-color: #334155 !important;
+        }
+        html.dark input::placeholder, 
+        html.dark textarea::placeholder {
+            color: #64748b !important;
+        }
+
+        /* Special active card borders or backgrounds */
+        html.dark .bg-indigo-50 {
+            background-color: rgba(79, 70, 229, 0.15) !important; /* trans-indigo-600 */
+            color: #e0e7ff !important;
+        }
+        html.dark .border-indigo-600 {
+            border-color: #6366f1 !important; /* indigo-500 */
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

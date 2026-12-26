@@ -1,0 +1,10 @@
+{
+  "name": "StudyBuddy AI",
+  "description": "Your friendly, patient AI study companion that simplifies complex topics through chat, flashcards, and real-time voice tutoring.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
